@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ops-jaeha/cutmaru-releases/main/assets/cutmaru-symbol.png" width="112" height="112" alt="cutmaru 로고">
+  <img src="https://raw.githubusercontent.com/cutmaru/cutmaru-releases/main/assets/cutmaru-symbol.png" width="112" height="112" alt="cutmaru 로고">
 </p>
 
 <h1 align="center">cutmaru</h1>
@@ -17,7 +17,7 @@ cutmaru는 방송 영상의 한국어 대본을 만들고, 앞뒤 맥락을 포�
 
 ## 다운로드
 
-Windows x64 프리릴리즈는 [GitHub Releases](https://github.com/ops-jaeha/cutmaru-releases/releases)의 **Assets**에서 받을 수 있다. 설치 파일과 확인용 SHA-256 파일, 해당 버전의 검증 범위를 제공한다.
+Windows x64 프리릴리즈는 [GitHub Releases](https://github.com/cutmaru/cutmaru-releases/releases)의 **Assets**에서 받을 수 있다. 설치 파일과 확인용 SHA-256 파일, 해당 버전의 검증 범위를 제공한다.
 
 ## 빠른 시작
 
